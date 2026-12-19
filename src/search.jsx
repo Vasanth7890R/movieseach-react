@@ -4,6 +4,7 @@ function Search(props)
         <>
         <div className="vasanth">
         <input type="text" id="java" />
+        
         <button onClick={() => props.getinput(document.getElementById("java").value)}>Search</button>
         </div>
         </>

@@ -27,6 +27,7 @@ function Api()
             {item.show.image && <img src={item.show.image.medium} alt={item.show.name} />}
             <h3>{item.show.name}</h3>
             <p>{item.show.premiered?.slice(0, 4) || "N/A"}</p>
+            <button onClick={() => alert(`Booked: ${item.show.name}`)}>Book Now</button>
         </div>
     ))}
     </>
